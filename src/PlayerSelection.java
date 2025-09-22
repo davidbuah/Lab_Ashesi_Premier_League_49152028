@@ -111,5 +111,7 @@ public class PlayerSelection {
 
         String eligibility=(age>=18 && age<=35 && weight2>=90)?"Play":"Rest";
         System.out.println("Final Decision " + eligibility);
+        String attacker=(jerseyNumber==10 || jerseyNumber==7 || jerseyNumber==11 || jerseyNumber==9)?"Yes":"No";
+        System.out.println("Attacker: "+ attacker);
     }
 }
